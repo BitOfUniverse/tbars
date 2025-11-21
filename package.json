@@ -1,0 +1,21 @@
+{
+  "name": "candles",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun run --watch index.ts"
+  },
+  "dependencies": {
+    "neo-blessed": "^0.2.0",
+    "blessed-contrib": "^4.11.0",
+    "@types/blessed": "^0.1.25"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
